@@ -8,7 +8,7 @@ Using Zowie to write the Zotero select link into the Finder comments of every PD
 </figure>
 </div>
 
-The nice thing about having the Zotero select link accessible from DEVONthink is that you can create smart rules to manipulate it further. For example, I use the following smart rule to copy the Zotero select link from the Finder Comments to the "URL" field of each PDF file indexed in DEVONthink:
+The nice thing about having the Zotero select link accessible from DEVONthink is that you can create smart rules to manipulate it further. For example, I use the following smart rule to copy the Zotero select link from the Finder Comments to the "URL" field of each PDF file from my Zotero storage folder indexed in DEVONthink:
 
 <div align="center">
 <figure>
