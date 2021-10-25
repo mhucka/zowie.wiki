@@ -23,25 +23,3 @@ where the following is the simple embedded script:
 <img width="550px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule-script.png">
 </figure>
 </div>
-
-## Dealing with network delays
-
-Since Zowie works by querying the Zotero servers over the network, and since uploading a newly-added file in Zotero takes time, there can be significant delays between the time you add a new entry to Zotero and the time Zowie can get an answer from Zotero. However, if you index your Zotero database folder in DEVONthink, it will notice new PDFs almost immediately.  If you use the rule above, it will often fail because Zowie will get invoked too soon after you add new files to Zotero.
-
-A workaround for this problem is to add a delay to the execution of the DEVONthink smart rule. Since DEVONthink does not offer a "pause" or "delay" smart rule action, you have to write a little bit of AppleScript to do it.  Here's what I do.  I have 2 actions in the smart rule:
-
-<div align="center">
-<figure>
-<img width="550px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule-2.png">
-</figure>
-</div>
-
-You see there are 2 actions in the rule. The first action is this delay script:
-
-<div align="center">
-<figure>
-<img width="550px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-delay-script.png">
-</figure>
-</div>
-
-and then the second action is the script to invoke Zowie show above.
