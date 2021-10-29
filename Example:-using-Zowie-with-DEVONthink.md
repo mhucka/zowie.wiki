@@ -90,3 +90,5 @@ where the following is the simple embedded script:
 <img width="550px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule-script.png">
 </figure>
 </div>
+
+Notice that the trigger condition is "every minute". The reason is the following: the file is already indexed and imported by DEVONthink, and what is done by the smart rule to run Zowie is merely to change the Finder comment on the file. None of the other DEVONthink trigger conditions will trigger on this change, so all that we are left with is the option to trigger it on a schedule.
