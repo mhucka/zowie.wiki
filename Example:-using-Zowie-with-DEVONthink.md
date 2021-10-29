@@ -79,7 +79,7 @@ The nice thing about having the Zotero select link accessible from DEVONthink is
 
 <div align="center">
 <figure>
-<img width="550px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule.png">
+<img width="550px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule-update-url.png">
 </figure>
 </div>
 
