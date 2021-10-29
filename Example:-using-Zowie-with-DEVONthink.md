@@ -87,11 +87,11 @@ where the following is the simple embedded script:
 
 ```applescript
 on performSmartRule(theRecords)
-	tell application id "DNtp"
-		repeat with theRecord in theRecords
-			set URL of theRecord to (get comment of theRecord)
-		end repeat
-	end tell
+    tell application id "DNtp"
+        repeat with theRecord in theRecords
+            set URL of theRecord to (get comment of theRecord)
+        end repeat
+    end tell
 end performSmartRule
 ```
 
