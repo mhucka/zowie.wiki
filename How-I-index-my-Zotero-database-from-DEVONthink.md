@@ -1,6 +1,6 @@
 The following is an explanation of how I set up indexing of Zotero's storage folder from DEVONthink.
 
-First, **do not to import the files into DEVONthink**: leave them where they are in Zotero's database. In DEVONthink, this is accomplished using what they call _indexing_. In the PDF manual for DEVONthink 3.8 (which you can download for free from https://www.devontechnologies.com/support/download/extras), the description of indexing starts on p. 51.
+First, **do not to import the files into DEVONthink**: leave them where they are in Zotero's database. In DEVONthink, use what they call _indexing_. In the PDF manual for DEVONthink 3.8 (which you can download for free from https://www.devontechnologies.com/support/download/extras), the description of indexing starts on p. 51.
 
 In my case, I have a couple of additional folders ("groups" in DEVONthink-speak) related to Zotero, so what I did is first create one top-level group in DEVONthink called "Zotero". I opened this "Zotero" group in a separate window in DEVONthink, and then used the menu item _File_ ▹ _Index Files and Folders_ and in the dialog that this produced, navigated to where I put my local Zotero database on disk outside of DEVONthink, and found the folder named "storage". 
 
