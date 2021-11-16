@@ -2,11 +2,7 @@ The following is an explanation of how I set up indexing of Zotero's storage fol
 
 First, **do not to import the files into DEVONthink**: leave them where they are in Zotero's database. In DEVONthink, use what they call _indexing_. In the PDF manual for DEVONthink 3.8 (which you can download for free from https://www.devontechnologies.com/support/download/extras), the description of indexing starts on p. 51.
 
-In my case, I have a couple of additional folders ("groups" in DEVONthink-speak) related to Zotero, so what I did is first create one top-level group in DEVONthink called "Zotero". I opened this "Zotero" group in a separate window in DEVONthink, and then used the menu item _File_ ▹ _Index Files and Folders_ and in the dialog that this produced, navigated to where I put my local Zotero database on disk outside of DEVONthink, and found the folder named "storage". 
-
-<p align="center">
-<img src="https://github.com/mhucka/zowie/blob/main/.graphics/fig1.png">
-</p>
+In my case, I have a couple of additional folders ("groups" in DEVONthink-speak) related to Zotero, so what I did is first create one top-level group in DEVONthink called "Zotero". I opened this "Zotero" group in a separate window in DEVONthink, and then used the menu item _File_ ▹ _Index Files and Folders_ (which has keyboard shortcut <kbd>⌥ ⌘ x</kbd>) and in the dialog that this produced, navigated to where I put my local Zotero database on disk outside of DEVONthink, and found the Zotero folder named "storage". 
 
 This will create a group in DEVONthink that is actually not a real group, but a pointer to the Zotero storage folder on disk. DEVONthink will proceed to create an index of all the files and folders it finds, and present them as if they were files and folders in your DEVONthink database. (They are not really "in" the database, and this is an important thing to keep in mind because it has implications for how you store things and whether you can synchronize the Zotero files between two computers running DEVONthink.)
 
