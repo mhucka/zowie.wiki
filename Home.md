@@ -1,5 +1,6 @@
 This wiki includes notes about various topics related to [Zowie](https://github.com/mhucka/zowie).
 
+* [Overview of how I use Zotero together with DEVONthink](https://github.com/mhucka/zowie/wiki/Overview-of-how-I-keep-bib-records-in-Zotero-and-notes-in-DEVONthink)
 * [Explanation of how I index my Zotero database in DEVONthink](https://github.com/mhucka/zowie/wiki/How-I-index-my-Zotero-database-from-DEVONthink)
 * [Example of using Zowie in combination with DEVONthink](https://github.com/mhucka/zowie/wiki/Example:-using-Zowie-with-DEVONthink)
 
