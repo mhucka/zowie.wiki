@@ -1,0 +1,16 @@
+The development of Zowie was motivated by the goal to use Zotero (not DEVONthink) to collect papers and maintain all bibliographic info, and use DEVONthink for everything else: search, PDF annotation, note-taking, and classification. This separation makes it possible to use Zotero for what it does best -- acquiring papers and maintaining bibliographic information -- and DEVONthink for what it does best too. The overall approach does the following:
+
+* Uses DEVONthink to index the PDFs stored in the Zotero database on my computer
+* Uses Zowie to write _Zotero select links_ into the DEVONthink metadata of the PDF files so that the PDFs contain reference the corresponding records in Zotero
+* Relies on DEVONthink's "launch url" command to make it easy to jump from DEVONthink to the Zotero entry for any given PDF.
+
+The Zowie configuration described elsewhere in this wiki makes the URL a PDF in DEVONthink be the entry in my (local) Zotero database, and thus the DEVONthink "launch url" keystroke (control-command-u) immediately switches to Zotero and shows the entry there.  (This link is called the _Zotero select link_ -- it has a form like `zotero://select/library/items/XHASHQER`. )
+
+Using DEVONthink for everything else makes it possible for me to mark up the PDFs using DEVONthink's PDF tools (which I like very much, especially on an iPad). It also makes it possible to keep notes as documents in DEVONthink that reference the PDFs in DEVONthink (so this part works on an iPad).
+
+In Zotero, to copy reference information or a citation, I created some keyboard shortcuts for copying citations and references in different formats (e.g., BibTeX because I use LaTeX to write papers and other long documents). The shortcuts are a mix of using Zutilo and Keyboard Maestro.
+
+Disadvantages:
+
+* This approach only works when using local storage in Zotero, and not when using the Zotero "referenced database" approach.
+* DEVONthink's "launch url" command doesn't work on iOS, so you can't use this approach to jump from DEVONthink to Zotero entries on an iPad.  I don't have a good solution for this at the moment.
