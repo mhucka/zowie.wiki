@@ -1,11 +1,11 @@
 When using [Zotero](https://zotero.org) for reference management, you may on 
 occasion want to work with the file attachments from outside of Zotero.  For example, if you're a [DEVONthink](https://www.devontechnologies.com/apps/devonthink) user, you will at some point discover the power of indexing your local Zotero database from DEVONthink.  However, when viewing or manipulating the PDF files from outside of Zotero, you may run into the following problem: when looking at a given PDF file, _how do you find out which Zotero entry it belongs to_?
 
-Using Zowie to write the [Zotero select link](https://zoteromusings.wordpress.com/2013/04/23/zotero-item-uris-from-client/) into the Finder comments of every PDF file makes it possible to find that link outside of Zotero. For example, in the FInder, you can do _Get Info_ on the file and find the Zotero in the Finder Comments.
+Using Zowie to write the [Zotero select link](https://zoteromusings.wordpress.com/2013/04/23/zotero-item-uris-from-client/) into the Finder comments of every PDF file makes it possible to find that link outside of Zotero. For example, in the Finder, you can do _Get Info_ on the file and find the Zotero in the Finder Comments. Similarly, in DEVONthink, it makes it possible to find the Zotero select link in the _Annotations & Reminders_ inspector:
 
 <div align="center">
 <figure>
-<img width="200px" src="https://github.com/mhucka/zowie/blob/main/.graphics/finder-comments.png">
+<img width="200px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-finder-comments.png">
 </figure>
 </div>
 
