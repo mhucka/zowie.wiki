@@ -20,7 +20,7 @@ This produces a nice flat listing of articles in my Zotero database:
 
 Then, when I'm looking for articles, I look in my "References" group instead of the "storage" group.
 
-Last note: I tried for a time to have a separate database for my Zotero materials, but ended up putting the index into my projects folder. The reasons were: (1) there's no way to share tags between databases in DEVONthink, and (2) the DEVONthink annotations facility only works within a single database and not across databases. Depending on how you use tags and annotations in DEVONthink, this may not matter to you, and maybe putting your Zotero index and other materials into a separate database may be more useful.
+Last note: I tried on two separate occasions to organize my materials in such a way that I kept the Zotero index in separate, dedicated DEVONthink database. I always ended up putting the index back into my main DEVONthink projects folder. The reasons are: (1) there's no way to share tags between databases in DEVONthink, and (2) the DEVONthink annotations facility only works within a single database and not across databases. Depending on how you use tags and annotations in DEVONthink, this may not matter to you, and maybe putting your Zotero index and other materials into a separate database may be more useful.
 
 Hope this helps!
 Mike
