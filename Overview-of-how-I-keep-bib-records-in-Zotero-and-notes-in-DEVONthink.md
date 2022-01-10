@@ -2,9 +2,9 @@ The development of Zowie was motivated by the goal to use Zotero to collect pape
 
 * Use DEVONthink to index the PDFs stored in the Zotero database on my computer;
 * Use Zowie to write _Zotero select links_ into the DEVONthink metadata of the PDF files so that the PDF files themselves contain references to their parent records in Zotero; and
-* Use DEVONthink's "launch url" command (<kbd>⌃⌘u</kbd>) to make it easy to jump from DEVONthink to the Zotero entry for any given PDF, by virtue of the fact that the PDF file contains the Zotero select link pointing to the bib record in Zotero.
+* Use DEVONthink's "launch url" command (<kbd>⌃</kbd><kbd>⌘</kbd><kbd>u</kbd>) to make it easy to jump from DEVONthink to the Zotero entry for any given PDF, by virtue of the fact that the PDF file contains the Zotero select link pointing to the bib record in Zotero.
 
-The Zowie configuration [described elsewhere in this wiki](https://github.com/mhucka/zowie/wiki/How-I-index-my-Zotero-database-from-DEVONthink) makes the URL a PDF in DEVONthink be the entry in my (local) Zotero database, and thus the DEVONthink "launch url" keystroke (control-command-u) immediately switches to Zotero and shows the entry there.  This link is called the _Zotero select link_ -- it has a form like `zotero://select/library/items/XHASHQER`.
+The Zowie configuration [described elsewhere in this wiki](https://github.com/mhucka/zowie/wiki/How-I-index-my-Zotero-database-from-DEVONthink) makes the URL a PDF in DEVONthink be the entry in my (local) Zotero database, and thus the DEVONthink "launch url" keystroke (<kbd>^</kbd><kbd>⌘</kbd><kbd>u</kbd>) immediately switches to Zotero and shows the entry there.  This link is called the _Zotero select link_ -- it has a form like `zotero://select/library/items/XHASHQER`.
 
 Using DEVONthink for everything else makes it possible for me to mark up the PDFs using DEVONthink's PDF tools (which I like very much, especially on an iPad). It also makes it possible to keep notes as documents in DEVONthink that reference the PDFs in DEVONthink (so this part works on an iPad).
 
