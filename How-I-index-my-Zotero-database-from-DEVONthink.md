@@ -9,7 +9,7 @@ This will create a group in DEVONthink that is actually not a real group, but a 
 An unfortunate thing about DEVONthink is that it doesn't provide a way to select which files are indexed: it indexes _everything_ in your Zotero database, including HTML, CSS, JavaScript, and other files that end up there if you store (e.g.) web pages in Zotero. It also presents the exact Zotero folder hierarchy as it appears on disk, which is really inconvenient when navigating within DEVONthink. So, to deal with that, what I did is create a DEVONthink smart group that searches the indexed "storage" folder in DEVONthink and finds only the most important file types, like PDF and a few others. Here's what that rule looks like for me:
 
 <p align="center">
-<img width="600px" src="https://github.com/mhucka/zowie/blob/main/.graphics/fig2.png">
+<img width="600px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-group-for-references.png">
 </p>
 
 This produces a nice flat listing of articles in my Zotero database:
