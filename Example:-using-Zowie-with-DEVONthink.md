@@ -15,7 +15,7 @@ In my DEVONthink setup, I index the Zotero `storage` folder where Zotero writes 
 
 <div align="center">
 <figure>
-<img width="600px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule-zowie.png">
+<img width="600px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-smart-rule-zowie-updated-2022-01-10.png">
 </figure>
 </div>
 
