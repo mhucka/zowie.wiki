@@ -5,7 +5,7 @@ Using Zowie to write the [Zotero select link](https://zoteromusings.wordpress.co
 
 <div align="center">
 <figure>
-<img width="200px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-finder-comments.png">
+<img width="400px" src="https://github.com/mhucka/zowie/blob/main/.graphics/devonthink-finder-comments.png">
 </figure>
 </div>
 
